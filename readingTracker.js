@@ -84,7 +84,6 @@ printDailySummary(readingLog);
 console.log("Total minutes read:", totalReadingMinutes(readingLog));
 console.log("Most read book:", mostReadBook(readingLog));
 
-
+// Test case 
 addReadBook("Sunday", "Harry Potter", 35);
 printDailySummary(readingLog);
-
